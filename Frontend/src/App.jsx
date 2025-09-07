@@ -1,8 +1,8 @@
 import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
-import Landing from './Componants/Landing'
-import Login from './Componants/Login';
-import SignUp from './Componants/Signup';
-import Dashboard from './Componants/Dashboard';
+import Landing from './Components/Landing'
+import Login from './Components/Login';
+import SignUp from './Components/Signup';
+import Dashboard from './Components/Dashboard';
 
 
 const App = () => {
