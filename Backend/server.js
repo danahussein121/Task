@@ -27,7 +27,7 @@ app.post("/signup", async (req, res) => {
       return res.status(400).json({ error: "This email is already assigned" });
     }
 
-    const username = `${firstName}.${lastName}`.toLowerCase();
+    const username =   `${firstName}.${lastName}`.toLowerCase();
     const salt = Math.random().toString(36).slice(2, 10);
     const passwordHash = customEncrypt(password, salt);
 
